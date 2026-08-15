@@ -19,4 +19,11 @@ Les captures d'ecran des diagrammmes sont dans le dossier /docs/captureEcran
 # Difficultes
 J'ai rencontrer des difficultes sur les includes et les extends parfois je me perds sur ces deux concepts.
 
+# Schéma SQL PostgreSQL / SQLite
+Pour les schema j'ai creer une base de donnée nommée storemanager sur PostgrSql et j'ai creer toutes les tables que j'ai eu dans le diagramme de classe. Toutes les tables sont dans storemanager.sql.
+
+Et pour SQLite c'est la premiere fois que j'utilise cette SGBD qui est plus leger que Postgresql et ne necessite pas de server. je l'ai installer sur le terminal par la commande sudo apt install SQLite3 par la suite j'ai creer les tables sur le terminal.
+
+# Singleton Database & Fallback
+
 

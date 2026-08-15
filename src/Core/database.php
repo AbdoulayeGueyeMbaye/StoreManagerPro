@@ -113,7 +113,7 @@ final class Database
         
         if (!$result) {
            
-            $schemaPath = __DIR__ . '/../../database/schema_sqlite.sql';
+             $schemaPath = __DIR__ . '/../../database/schema_sqlite.sql';
             if (file_exists($schemaPath)) {
                 $sql = file_get_contents($schemaPath);
                 $this->pdo->exec($sql);
