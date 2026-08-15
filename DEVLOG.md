@@ -13,5 +13,10 @@ le trosieme c'est pour chargé de stock: Il peut se connecter et acceder aux app
 
 Et le dernier: Inventaire: une fois se connecter il peut consulter le Catalogue (produits, clients, fournisseurs) Création et consultation du catalogue produits/tiers, sans accès aux ventes, dettes ni approvisionnements.
 
+J'ai aussi le diagramme de classe qui compte plus de 10 classes et de relations d'association q'on peut noter sur les ligne de ventes et les lignes d'achats.
+Les captures d'ecran des diagrammmes sont dans le dossier /docs/captureEcran
+
 # Difficultes
 J'ai rencontrer des difficultes sur les includes et les extends parfois je me perds sur ces deux concepts.
+
+
