@@ -1,0 +1,123 @@
+@startuml StoreManager_Class
+
+class Utilisateur {
+    id
+    nom
+    email
+    password
+    role
+    
+}
+
+
+class Categorie {
+    id
+    nom
+    description
+}
+
+class Produit {
+    id
+    reference
+    designation
+    prixAchat
+    prixVente
+    quantiteStock
+    seuilAlerte
+   
+}
+
+class Fournisseur {
+    id
+    nom
+    contact
+    adresse
+}
+
+class Client {
+    id
+    nom
+    telephone
+    email
+    solde
+   
+}
+
+class Stock {
+    id
+    produitId
+    quantite
+    emplacement
+    
+}
+
+class MouvementStock {
+     id
+    type
+    quantite
+    date
+    motif
+}
+
+class CommandeAchat {
+    id
+    reference
+    date
+    totalHT
+     statut
+     }
+   
+
+class LigneAchat {
+    quantite
+    prixUnitaire
+    sousTotal
+    
+}
+
+class CommandeVente {
+     id
+     reference
+    date
+    total
+    statut
+  
+}
+
+class LigneVente {
+     quantite
+    prixUnitaire
+    remise
+    sousTotal
+}
+
+class Facture {
+     id
+     numero
+     montantHT
+     montantTTC
+     statut
+    
+}
+
+class Paiement {
+     id
+     montant
+     mode
+    date
+}
+
+Categorie "1" -- "0..*" Produit
+Produit "1" -- "1" Stock
+Produit "1" -- "0..*" MouvementStock
+Fournisseur "1" -- "0..*" CommandeAchat
+CommandeAchat "1" *-- "1..*" LigneAchat
+Produit "1" -- "0..*" LigneAchat
+Produit "1" -- "0..*" LigneVente
+Client "1" -- "0..*" CommandeVente
+Utilisateur "1" -- "0..*" CommandeVente
+CommandeVente "1" *-- "1..*" LigneVente
+CommandeVente "1" -- "0..1" Facture
+Facture "1" -- "0..*" Paiement
+Utilisateur "1" -- "0..*" MouvementStock
+@enduml

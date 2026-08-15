@@ -1,0 +1,40 @@
+@startuml charge_stock
+
+left to right direction
+
+actor "Chargé de Stock" as Stock
+
+rectangle "charge_stock" {
+
+  usecase "Se connecter" as UC1
+  usecase "Ajouter un article à réceptionner" as UC2
+  usecase "Réceptionner une livraison (BL)" as UC3
+  usecase "Annuler une réception" as UC4
+  usecase "Consulter les bordereaux de livraison" as UC5
+  usecase "Ajouter un produit au catalogue" as UC6
+  usecase "filtrer les produits" as UC7
+  usecase "Enregistrer un client" as UC8
+  usecase "Enregistrer un fournisseur" as UC9
+  usecase "Consulter le répertoire clients" as UC10
+  usecase "Consulter le répertoire fournisseurs" as UC11
+  usecase "Se déconnecter" as UC12
+}
+
+Stock --> UC1
+Stock --> UC2
+Stock --> UC3
+Stock --> UC4
+Stock --> UC5
+Stock --> UC6
+Stock --> UC7
+Stock --> UC8
+Stock --> UC9
+Stock --> UC10
+Stock --> UC11
+Stock --> UC12
+
+UC3 ..> UC2 : <<include>>
+UC3 ..> UC5 : <<include>>
+
+
+@enduml

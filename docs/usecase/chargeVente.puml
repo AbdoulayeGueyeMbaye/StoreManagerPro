@@ -1,0 +1,42 @@
+@startuml charge_vente
+
+left to right direction
+
+actor "Chargé de Vente" as Vente
+
+rectangle "Charge vente" {
+
+  usecase "Se connecter" as UC1
+  usecase "Sélectionner un client" as UC2
+  usecase "Ajouter un produit au panier" as UC3
+  usecase "Retirer un produit du panier" as UC4
+  usecase "Choisir le mode de règlement" as UC5
+  usecase "Valider la vente" as UC6
+  usecase "Consulter le registre des ventes" as UC7
+  usecase "Consulter la liste des dettes" as UC8
+  usecase "Rechercher un client débiteur" as UC9
+  usecase "Enregistrer un remboursement" as UC10
+  usecase "Générer une alerte SMS de relance" as UC11
+  usecase "Se déconnecter" as UC12
+}
+
+Vente --> UC1
+Vente --> UC2
+Vente --> UC3
+Vente --> UC4
+Vente --> UC5
+Vente --> UC6
+Vente --> UC7
+Vente --> UC8
+Vente --> UC9
+Vente --> UC10
+Vente --> UC11
+Vente --> UC12
+
+UC6 ..> UC2 : <<include>>
+UC6 ..> UC3 : <<include>>
+UC6 ..> UC8 : <<extend>>
+UC10 ..> UC9 : <<include>>
+
+
+@enduml

@@ -1,0 +1,35 @@
+@startuml Admin_Boutique
+
+left to right direction
+
+actor "Admin Boutique" as Admin
+
+rectangle "Admin Boutique" {
+
+  usecase "Se connecter" as UC1
+  usecase "Consulter Dashboard" as UC2
+  usecase "Voir les ventes" as UC3
+  usecase "Consulter les ruptures de stock" as UC4
+  usecase "Consulter les livraisons attendues" as UC5
+  usecase "Consulter les soldes fournisseurs" as UC6
+  usecase "Effectuer une vente" as UC7
+  usecase "Gérer les dettes clients" as UC8
+  usecase "Gérer les approvisionnements" as UC9
+  usecase "Gérer le catalogue produits & tiers" as UC10
+  usecase "Se déconnecter" as UC11
+}
+
+Admin --> UC1
+Admin --> UC2
+Admin --> UC7
+Admin --> UC8
+Admin --> UC9
+Admin --> UC10
+Admin --> UC11
+
+UC2 ..> UC3 : <<include>>
+UC2 ..> UC4 : <<include>>
+UC2 ..> UC5 : <<include>>
+UC2 ..> UC6 : <<include>>
+
+@enduml
