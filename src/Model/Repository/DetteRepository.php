@@ -2,8 +2,8 @@
 
 namespace src\Model\Repository;
 
-use src\Core\Database;
-use src\Model\Entity\Dette;
+use App\Core\Database;
+use App\Model\Entity\Dette;
 use PDO;
 
 final class DetteRepository

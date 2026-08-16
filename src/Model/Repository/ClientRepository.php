@@ -1,9 +1,9 @@
 <?php
 
-namespace src\Model\Repository;
+namespace App\Model\Repository;
 
-use src\Core\Database;
-use src\Model\Entity\Client;
+use App\Core\Database;
+use App\Model\Entity\Client;
 use PDO;
 
 final class ClientRepository

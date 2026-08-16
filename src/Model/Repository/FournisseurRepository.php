@@ -1,9 +1,9 @@
 <?php
 
-namespace src\Model\Repository;
+namespace App\Model\Repository;
 
-use src\Core\Database;
-use src\Model\Entity\Remboursement;
+use App\Core\Database;
+use App\Model\Entity\Remboursement;
 use PDO;
 
 final class RemboursementRepository
