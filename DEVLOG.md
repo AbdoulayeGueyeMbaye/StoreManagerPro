@@ -26,4 +26,16 @@ Et pour SQLite c'est la premiere fois que j'utilise cette SGBD qui est plus lege
 
 # Singleton Database & Fallback
 
+# Phase 2 POO & Ventes 
+# Entite POO 
+Cette phase nous permet de creer les entity pour tous les classes exemple la table produits devient une classe produits, les colonnes deviennent des attributs, et les lignes deviennent des objets.
 
+Apres voir creer la classe Produit avec le contructeur et les attributs qui sont private qui nous permettent de gerer 
+## l'encapsulation
+ c'est à dire que les données ne peuvent pas etre modifiées que dans cette classe produit. 
+Et aussi qu'on met final Class produit veut dire que la classe produit ne peut pas etre herité.
+
+# Model/Repository
+C'est le pont entre l'application et la base de donnée c'est ici que se passe les requettes preparées et le mapping. On transforme les lignes SQL n objet. On a plusieurs Repository par exemple ProduitRepository.php avec la classe 
+Explication du code de ProduitRepository.php: Apres avoir recuperer la base de donnée avec use PDO, on declare la classe final ProduitRepository avec le constructeur avec deux possibilités si le PDO existe on utilise sinon on utilise le Database. La methode findID() permet de trouver un prosuit par son ID. Si le prosuit existe on le recupere avec $row. 
+FindAll() recupere tous les produits, la methode updateQuantite() modifie la quantite. Et en fin la methode hydrate() nous permet de transformer les ligne SQl en objet.

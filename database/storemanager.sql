@@ -147,3 +147,14 @@ CREATE TABLE remboursements (
     date_remboursement DATE DEFAULT CURRENT_DATE,
     created_at TIMESTAMP DEFAULT NOW()
 );
+
+CREATE TABLE dettes (
+    id SERIAl PRIMARY KEY,
+    client_id INT NOT NULL,
+    montant DECIMAL(10,2) NOT NULL,
+    date DATE NOT NULL,
+    motif TEXT NOT NULL,
+    statut VARCHAR(50) DEFAULT 'EN COURS',
+    FOREIGN KEY (client_id) REFERENCES clients(id)
+);
+

@@ -1,5 +1,5 @@
 <?php
-namespace App\Core;
+namespace src\Core;
 
 use PDO;
 use PDOException;
@@ -48,7 +48,7 @@ final class Database
     
     private function connectWithFallback(): void
     {
-        // 1. TENTATIVE POSTGRESQL
+        
         try {
             $dsn = sprintf(
                 "pgsql:host=%s;port=%s;dbname=%s;options='--client_encoding=%s'",
@@ -72,7 +72,7 @@ final class Database
             $this->driverUsed = 'pgsql';
             
         } catch (PDOException $e) {
-            // 2. FALLBACK SQLITE
+            
             try {
                 $sqliteDir = dirname(self::SQLITE_PATH);
                 if (!is_dir($sqliteDir)) {
